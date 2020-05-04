@@ -5,8 +5,8 @@ This project enables the use of a Reigl VZ400 or VZ1000 lidar scanner to detect 
 No snow lidar frame scan:
 ![](https://github.com/CRREL/Mammoth-A-TLS/blob/master/Images/no_snow_frame.png)
 
-Snow lidar frame scan:
+Snowing lidar frame scan:
 ![](https://github.com/CRREL/Mammoth-A-TLS/blob/master/Images/snow_frame.png)
 
-Snow lidar line scan:
+Snowing lidar line scan:
 ![](https://github.com/CRREL/Mammoth-A-TLS/blob/master/Images/snow_line.png)
