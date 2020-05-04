@@ -9,4 +9,4 @@ Snow lidar frame scan:
 ![](https://github.com/CRREL/Mammoth-A-TLS/blob/master/Images/snow_frame.png)
 
 Snow lidar line scan:
-![](https://github.com/CRREL/Mammoth-A-TLS/blob/master/Images/snow_line.png)
+![](https://github.com/CRREL/Mammoth-A-TLS/blob/master/Images/snow_liine.png)
