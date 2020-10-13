@@ -3,7 +3,7 @@ General Hardware Overview:
 
 The following contains individual wiring block diagrams to describe individual components of the Mammoth A-TLS system:
 
-1. Riegl VZ400i:
+1. Riegl VZ400i:                            
 ![](https://github.com/CRREL/Mammoth-A-TLS/blob/master/Images/riegl-vz400i-diagram.png)
 
 2. Stealth LPC-835 Linux Computer:
