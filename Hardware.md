@@ -1,7 +1,6 @@
 General Hardware Overview:
 ![](https://github.com/CRREL/Mammoth-A-TLS/blob/master/Images/mammoth-hardware.png)
 
-The following contains individual wiring block diagrams to describe individual components of the Mammoth A-TLS system:
 ----------------
 1. Riegl VZ400i:
 
