@@ -10,7 +10,7 @@ The following contains individual wiring block diagrams to describe individual c
 ![](https://github.com/CRREL/Mammoth-A-TLS/blob/master/Images/stealth-lpc-835-front-diagram.png)
 
 3. Hoffman A16H1608ALLP Enclosure:
-- see general hardware overview 
+  - see general hardware overview 
 
 4. Two-Gang Electrical Box:
 ![](https://github.com/CRREL/Mammoth-A-TLS/blob/master/Images/2-gang-electrical-box.png)
