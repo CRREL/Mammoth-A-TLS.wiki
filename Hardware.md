@@ -1,4 +1,5 @@
 General Hardware Overview:
+*PRIOR TO SYSTEM REBUILD, NO LONGER CURRENT INFORMATION*
 ![](https://github.com/CRREL/Mammoth-A-TLS/blob/master/Images/mammoth-hardware.png)
 
 ----------------
